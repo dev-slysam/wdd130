@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | White Water Rafting</title>
+    <meta name="description" content="Ready to hit the rapids? Contact Water rafting company to book a rafting trip, ask about group rates, or plan your adventure. Call, email, or send us a message today.">
+    <meta name="author" content="Sly Sam Sibanda">
+
+    <link rel="stylesheet" href="styles/rafting.css">
+</head>
+
+<body>
+    <header>
+        <img src="images/z-wwr-blue.jpg" alt="rafting site logo">
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="trips.html">Trips</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Company information, centred at the top -->
+        <div class="company-info">
+            <h1>White Water Rafting Company</h1>
+            <address>
+                <p>123 Main River Street<br>Victoria Falls, Zimbabwe</p>
+                <p><a href="tel:+263700000">+2630 000 000 </a></p>
+                <p><a href="mailto:info@whitewater.com">info@whitewater.com</a></p>
+            </address>
+        </div>
+
+        <!-- Map on the left, form on the right -->
+        <div class="contact-main">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d1026323.2384496091!2d29.559854430107702!3d-19.04048667722874!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e1!3m2!1sen!2szw!4v1796152520602!5m2!1sen!2szw" width="600" height="450" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" title="Map showing the White Water Rafting Company location"></iframe><iframe></iframe>
+
+            <form action="#" method="post">
+                <div class="form-row">
+                    <label for="name">Name</label>
+                    <input type="text" id="name" name="name" placeholder="Your name" required>
+                </div>
+
+                <div class="form-row">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" placeholder="you@example.com" required>
+                </div>
+
+                <div class="form-row" role="group" aria-labelledby="purpose-label">
+                    <span id="purpose-label" class="label-text">Message Purpose</span>
+                    <div class="radio-group">
+                        <div class="choice">
+                            <input type="radio" id="general" name="purpose" value="general" checked>
+                            <label for="general">General Inquiry</label>
+                        </div>
+                        <div class="choice">
+                            <input type="radio" id="reservation" name="purpose" value="reservation">
+                            <label for="reservation">Reservation Question</label>
+                        </div>
+                        <div class="choice">
+                            <input type="radio" id="suggestion" name="purpose" value="suggestion">
+                            <label for="suggestion">Website Suggestion</label>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="form-stack">
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" rows="5" placeholder="Type here" required></textarea>
+                </div>
+
+                <div class="choice newsletter">
+                    <input type="checkbox" id="newsletter" name="newsletter" value="yes">
+                    <label for="newsletter">Please subscribe me to the monthly newsletter</label>
+                </div>
+
+                <button type="submit">Get in Touch!</button>
+            </form>
+        </div>
+
+        <!-- Employee profiles (reuses the .adventure gallery styles) -->
+        <section class="adventure staff">
+            <h2>We Are Here to Serve You</h2>
+            <div class="gallery">
+                <figure>
+                    <img src="images/worker-1.jpg" alt="Portrait of Sam Sibanda" width="140" height="140">
+                    <figcaption>Sam Sibanda<br>Owner and Lead Guide</figcaption>
+                </figure>
+                <figure>
+                    <img src="images/worker-2.jpg" alt="Portrait of Tendai Moyo" width="140" height="140">
+                    <figcaption>Tendai Moyo<br>Safety Officer</figcaption>
+                </figure>
+                <figure>
+                    <img src="images/worker-3.jpg" alt="Portrait of Rudo Chikwanha" width="140" height="140">
+                    <figcaption>Rudo Chikwanha<br>Reservations Manager</figcaption>
+                </figure>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Copyright&copy; 2026 🌴White Water Rafting🌴 Sly Sam Sibanda</p>
+        <nav class="socialmedia">
+            <a href="https://facebook.com">
+                <img src="images/facebook-round-color-icon.svg" alt="Facebook Icon" width="100" height="100">
+            </a>
+            <a href="https://linkedin.com">
+                <img src="images/linkedin-app-icon.svg" alt="LinkedIn Icon" width="100" height="100">
+            </a>
+            <a href="https://instagram.com">
+                <img src="images/ig-instagram-icon.svg" alt="Instagram Icon" width="100" height="100">
+            </a>
+        </nav>
+    </footer>
+</body>
+
+</html>
